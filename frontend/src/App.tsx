@@ -1,9 +1,13 @@
-import { Route, Router, Routes } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom"
 import "./App.css";
 import PrivateRoute from "./Components/PrivateRoute";
 import RegisterPage from "./Components/RegisterPage";
 import LoginPage from "./Components/LoginPage";
 import NotAuthorizedPage from "./Components/NotAuthorizedPage";
+import BrowsePage from "./Components/BrowsePage";
+import CustomerPage from "./Components/CustomerPage";
+import AdminPage from "./Components/AdminPage";
+import HomePage from "./Components/HomePage";
 
 function App() {
     return (
@@ -20,10 +24,10 @@ function App() {
                     <Route path="/admin" element={<AdminPage />} />
                 </Route>
                 <Route path="/not-authorized" element={<NotAuthorizedPage />} />
-                <Route path="*" element={<PageNotFound />} />
             </Routes>
         </Router>
     );
 }
 
 export default App;
+//<Route path="*" element={<PageNotFound />} />
